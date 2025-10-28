@@ -1,0 +1,10 @@
+chromadb
+neo4j
+transformers
+torch
+python-dotenv
+requests
+accelerate
+numpy
+pandas
+scikit-learn
